@@ -22,10 +22,10 @@ public class teste02 {
          // SEMPRE devemos retornar o tipo solicitando e usamos a palavra return valor/variável
 
         public  String exibirComRetorno(){
-            String mensagem = "\nDescrição do exercício\n" + nome + "\n" +
+            String mensagem = "\nDescrição do exercício\n" + "nome" + "\n" +
                     "musculo" + "\n" +
                     "descricao" + "\n" +
-                    "Series:" +   "\n" +
+                    "Series:" +  "\n" +
                     "Repetições:" + "\n" +
                     "Carga:" + "\n" +
                     "Dificuldade:" + "\n" +
